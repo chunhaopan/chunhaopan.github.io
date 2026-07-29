@@ -1,32 +1,86 @@
-document.addEventListener("DOMContentLoaded", () => {
-    // Controllo che il database sia presente
+// ==========================================
+// 1. GESTIONE MENU MOBILE (Globale e sicura)
+// ==========================================
+window.menuAnimation = function(x) {
+    const menuNasc = document.querySelector(".menu2");
+    x.classList.toggle("change");
+    if (menuNasc) {
+        menuNasc.classList.toggle("change");
+    }
+};
+
+// ==========================================
+// 2. FUNZIONE DI GENERAZIONE DINAMICA
+// ==========================================
+function generaStrutturaAnime() {
     if (typeof animeDatabase === 'undefined') {
-        console.error("Errore: 'animeDatabase' non trovato. Assicurati di aver incluso ../dati.js nell'HTML.");
+        console.error("Errore: 'animeDatabase' non trovato. Verifica di aver incluso dati.js prima di script.js.");
         return;
     }
 
     animeDatabase.forEach(anime => {
-        // Genera solo se il tier esiste e non è una stringa vuota
-        if (anime.tier && anime.tier.trim() !== "") {
-            const tierKey = anime.tier.trim().toUpperCase();
-            const contentDiv = document.querySelector(`.row[data-tier="${tierKey}"] .tier-content`);
-            
-            if (contentDiv) {
-                const imgElement = document.createElement("img");
-                
-                // Corregge il percorso delle immagini locali per le sottocartelle
-                let imgSrc = anime.img;
-                if (!imgSrc.startsWith("http") && !imgSrc.startsWith("/")) {
-                    imgSrc = "/" + imgSrc; 
-                }
+        const container = document.querySelector(`.anime-grid[data-section="${anime.section}"]`);
+        
+        if (container) {
+            const gridItem = document.createElement('div');
+            gridItem.className = 'grid-item';
 
-                imgElement.src = imgSrc;
-                imgElement.alt = anime.title;
-                imgElement.title = anime.title;
-                imgElement.loading = "lazy";
-                
-                contentDiv.appendChild(imgElement);
-            }
+            gridItem.innerHTML = `
+                <img src="${anime.img}" alt="${anime.title}">
+                <p class="title">${anime.title}</p>
+                <p class="description"></p>
+            `;
+
+            container.appendChild(gridItem);
         }
+    });
+}
+
+// ==========================================
+// 3. INIZIALIZZAZIONE LOGICA SITO
+// ==========================================
+document.addEventListener('DOMContentLoaded', () => {
+    
+    // Genera gli anime nella griglia
+    generaStrutturaAnime();
+
+    // Gestione della Barra di Ricerca
+    const searchInput = document.querySelector('.searchBar input[type="text"]');
+    const searchButton = document.querySelector('.searchBar button');
+    
+    const filterItems = () => {
+        const gridItems = document.querySelectorAll('.anime-grid .grid-item');
+        const searchTerm = searchInput.value.toLowerCase().trim();
+        
+        gridItems.forEach(item => {
+            const titleElement = item.querySelector('.title');
+            if (titleElement) {
+                const titleText = titleElement.textContent.toLowerCase();
+                item.style.display = titleText.includes(searchTerm) ? 'flex' : 'none';
+            }
+        });
+    };
+
+    if (searchButton && searchInput) {
+        searchButton.addEventListener('click', filterItems);
+        searchInput.addEventListener('input', filterItems); 
+    }
+});
+// ==========================================
+// 4. GESTIONE VIDEO OPENING / ENDING (IFRAME)
+// ==========================================
+let allIframe = document.querySelectorAll("iframe");
+document.querySelectorAll(".opEd").forEach((e) => {
+    let iframe = e.querySelector("iframe");
+    e.querySelectorAll("h3").forEach((e2) => {
+        e2.addEventListener("click", function(event) {   
+            let videoSrc = event.currentTarget.getAttribute("data-src");
+            allIframe.forEach((e3) => {
+                e3.setAttribute("src", "");
+            });
+            if (iframe) {
+                iframe.setAttribute("src", videoSrc);
+            }
+        });
     });
 });
