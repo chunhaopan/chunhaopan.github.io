@@ -5,7 +5,8 @@
     width: 85%; /* Leggermente più largo per far respirare i contenuti */
     max-width: 1200px;
     background-color: #1a1a1a; /* Sfondo scuro per far risaltare i colori */
-    margin: 30px auto;
+    margin: 0px auto;
+    padding-bottom: 30px;
     border-radius: 12px;
     overflow: hidden; /* Angoli curvi perfetti */
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
@@ -58,7 +59,7 @@
 
 /* Effetto al passaggio del mouse sull'immagine */
 .tier-content img:hover {
-    transform: scale(1.1); /* Ingrandisce leggermente */
+    transform: scale(1.05); /* Ingrandisce leggermente */
     box-shadow: 0 6px 12px rgba(0,0,0,0.6);
     z-index: 10;
 }
