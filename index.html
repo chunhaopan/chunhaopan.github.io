@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anime</title>
+    <title>Document</title>
+    <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -17,38 +18,74 @@
                 <div class="bar3"></div>
             </div>
             <div class="menu2">
-                <div><p><a href="\">Home</a></p></div>
-                <div><p><a href="\classification\">Classification</a></p></div>
-                <div><p><a href="\Op and Ed\">Op & Ed</a></p></div>
-                <div><p><a href="\campo minato\">Campo minato</a></p></div>
-                <div><p><a href="\BoingBoing\">BoingBoing</a></p></div>
-                <div><p><a href="\Mambo_run\">Mambo Run</a></p></div>
+                <div>
+                    <p><a href="/">Home</a></p>
+                </div>
+                <div>
+                    <p><a href="/classification/">Classification</a></p>
+                </div>
+                <div>
+                    <p><a href="/Op and Ed/">Op & Ed</a></p>
+                </div>
+                <div>
+                    <p><a href="/campo minato/">Campo minato</a></p>
+                </div>
+                <div>
+                    <p><a href="/BoingBoing/">BoingBoing</a></p>
+                </div>
+                <div>
+                    <p><a href="/Mambo_run/">Mambo Run</a></p>
+                </div>
+
             </div>
             <div class="searchBar">
                 <input type="text" name="" id="">
                 <button>Cerca</button>
             </div>
         </div>
-
-        <div id="main">
-            <div>
-                <p>Anime</p>
-            </div>
-
-            <div class="anime-grid" data-section="principale"></div>
-
-            <h2>Ottobre 2025 - Marzo 2026</h2>
-            <div class="anime-grid" data-section="ott25-mar26"></div>
-
-            <h2>Aprile 2026 - Settembre 2026</h2>
-            <div class="anime-grid" data-section="apr26-set26"></div>
-
-            <h2>Anime in lista</h2>
-            <div class="anime-grid" data-section="in-lista"></div>
+    </div>
+<div id="main">
+    <h1 style="text-align:center; padding-top:20px;">Classificazione</h1>
+    <p style="text-align:center;">Tutto soggettivo</p>
+    
+    <div id="tierlist">
+        <!-- RIGA S -->
+        <div class="row" data-tier="S">
+            <div class="tier-label tier-s">S</div>
+            <div class="tier-content"></div>
+        </div>
+        <!-- RIGA A -->
+        <div class="row" data-tier="A">
+            <div class="tier-label tier-a">A</div>
+            <div class="tier-content"></div>
+        </div>
+        <!-- RIGA B -->
+        <div class="row" data-tier="B">
+            <div class="tier-label tier-b">B</div>
+            <div class="tier-content"></div>
+        </div>
+        <!-- RIGA C -->
+        <div class="row" data-tier="C">
+            <div class="tier-label tier-c">C</div>
+            <div class="tier-content"></div>
+        </div>
+        <!-- RIGA D -->
+        <div class="row" data-tier="D">
+            <div class="tier-label tier-d">D</div>
+            <div class="tier-content"></div>
+        </div>
+        <!-- RIGA E -->
+        <div class="row" data-tier="E">
+            <div class="tier-label tier-e">E</div>
+            <div class="tier-content"></div>
         </div>
     </div>
-
-    <script src="dati.js"></script>
+</div>
+<div id="footer">
+    </div>
+    <script src="../script.js"></script>
+    <script src="/dati.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
