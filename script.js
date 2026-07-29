@@ -1,23 +1,26 @@
 document.addEventListener("DOMContentLoaded", () => {
     // Controllo che il database sia presente
     if (typeof animeDatabase === 'undefined') {
-        console.error("Errore: 'animeDatabase' non trovato. Assicurati che ../dati.js sia caricato prima di questo script.");
+        console.error("Errore: 'animeDatabase' non trovato. Assicurati di aver incluso ../dati.js nell'HTML.");
         return;
     }
 
     animeDatabase.forEach(anime => {
-        // PROCEDE SOLO SE tier ESISTE ED È DIVERSO DA UNA STRINGA VUOTA
+        // Genera solo se il tier esiste e non è una stringa vuota
         if (anime.tier && anime.tier.trim() !== "") {
-            
-            // Converte l'eventuale "s" in "S" per sicurezza
             const tierKey = anime.tier.trim().toUpperCase();
-            
-            // Trova la riga corrispondente (S, A, B, C, D, E)
             const contentDiv = document.querySelector(`.row[data-tier="${tierKey}"] .tier-content`);
             
             if (contentDiv) {
                 const imgElement = document.createElement("img");
-                imgElement.src = anime.img;
+                
+                // Corregge il percorso delle immagini locali per le sottocartelle
+                let imgSrc = anime.img;
+                if (!imgSrc.startsWith("http") && !imgSrc.startsWith("/")) {
+                    imgSrc = "/" + imgSrc; 
+                }
+
+                imgElement.src = imgSrc;
                 imgElement.alt = anime.title;
                 imgElement.title = anime.title;
                 imgElement.loading = "lazy";
@@ -25,6 +28,5 @@ document.addEventListener("DOMContentLoaded", () => {
                 contentDiv.appendChild(imgElement);
             }
         }
-        // Se tier non c'è o è vuoto (""), lo script ignora l'anime e passa al successivo
     });
 });
