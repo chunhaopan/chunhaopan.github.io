@@ -82,7 +82,7 @@ const animeDatabase = [
     { title: "Cosmic Princess Kaguya!", img: "https://myanimelist.net/images/anime/1758/153953.jpg", section: "apr26-set26" , tier:"B"},
     { title: "Summer Time Rendering", img: "https://myanimelist.net/images/anime/1120/120796.jpg", section: "apr26-set26" , tier:"C"},
     { title: "Hyouka", img: "https://cdn.myanimelist.net/images/anime/13/50521.jpg", section: "apr26-set26" , tier:"S"},
-    { title: "Grand Blue", img: "https://myanimelist.net/images/anime/1302/94882.jpg", section: "apr26-set26" , tier:"B"}
+    { title: "Grand Blue", img: "https://myanimelist.net/images/anime/1302/94882.jpg", section: "apr26-set26" , tier:"B"},
 
     // --- ANIME IN LISTA ---
     { title: "Made in abyss", img: "/img/made in abyss.jpg", section: "in-lista" },
@@ -95,5 +95,5 @@ const animeDatabase = [
     { title: "Date A Live", img: "https://myanimelist.net/images/anime/13/44844.jpg", section: "in-lista" },
     { title: "KonoSuba: God's Blessing on This Wonderful World!", img: "https://myanimelist.net/images/anime/1895/142748.jpg", section: "in-lista" },
     { title: "Air", img: "https://myanimelist.net/images/anime/8/73522.jpg", section: "in-lista" },
-    { title: "Charlotte", img: "https://myanimelist.net/images/anime/1826/147276.jpg", section: "in-lista" },
+    { title: "Charlotte", img: "https://myanimelist.net/images/anime/1826/147276.jpg", section: "in-lista" }
 ];
