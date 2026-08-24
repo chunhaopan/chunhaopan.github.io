@@ -82,7 +82,12 @@ const animeDatabase = [
     { title: "Cosmic Princess Kaguya!", img: "https://myanimelist.net/images/anime/1758/153953.jpg", section: "apr26-set26" , tier:"B"},
     { title: "Summer Time Rendering", img: "https://myanimelist.net/images/anime/1120/120796.jpg", section: "apr26-set26" , tier:"C"},
     { title: "Hyouka", img: "https://cdn.myanimelist.net/images/anime/13/50521.jpg", section: "apr26-set26" , tier:"S"},
-    { title: "Grand Blue", img: "https://myanimelist.net/images/anime/1302/94882.jpg", section: "apr26-set26" , tier:"B"},
+    { title: "Grand Blue", img: "https://myanimelist.net/images/anime/1302/94882.jpg", section: "apr26-set26" , tier:"A"},
+    { title: "Tsuki ga Kirei", img: "https://cdn.myanimelist.net/images/anime/2/85592.jpg", section: "apr26-set26" , tier:"A"},
+    { title: "Goodbye, Lara", img: "https://cdn.myanimelist.net/images/anime/1411/156343.jpg", section: "apr26-set26" , tier:"B"},
+    { title: "Girls Band Cry", img: "https://cdn.myanimelist.net/images/anime/1711/140515.jpg", section: "apr26-set26" , tier:"A"},
+    { title: "Lucky☆Star", img: "https://cdn.myanimelist.net/images/anime/1561/115660.jpg", section: "apr26-set26" , tier:"A"},
+    { title: "False Memory", img: "https://cdn.myanimelist.net/images/anime/1288/147047.jpg", section: "apr26-set26" , tier:"A"},
 
     // --- ANIME IN LISTA ---
     { title: "Made in abyss", img: "/img/made in abyss.jpg", section: "in-lista" },
