@@ -95,11 +95,11 @@ const animeDatabase = [
     { title: "There's No Freaking Way I'll be Your Lover! Unless...", img: "https://cdn.myanimelist.net/images/anime/1887/150496.jpg", section: "ott26-mar27" , tier:"B"},
     { title: "FX Fighter Kurumi-chan", img: "https://cdn.myanimelist.net/images/anime/1928/160253.jpg", section: "ott26-mar27" , tier:"C"},
     { title: "Even the Student Council Has Its Holes!", img: "https://cdn.myanimelist.net/images/anime/1877/160134.jpg", section: "ott26-mar27" , tier:"A"},
-    { title: "My Teen Romance Comedy: SNAFU", img: "/img/My Teen Romance Comedy SNAFU.jpeg", section: "ott26-mar27", tier:"B" },
+    { title: "My Teen Romance Comedy: SNAFU", img: "/img/Saekano How to Raise a Boring Girlfriend.jpeg", section: "ott26-mar27", tier:"B" },
    
     // --- ANIME IN LISTA ---
     { title: "Made in abyss", img: "/img/made in abyss.jpg", section: "in-lista" },
-    { title: "Saekano: How to Raise a Boring Girlfriend", img: "/img/Saekano How to Raise a Boring Girlfriend.jpeg", section: "in-lista" },
+    { title: "Saekano: How to Raise a Boring Girlfriend", img: "/img/My Teen Romance Comedy SNAFU.jpeg", section: "in-lista" },
     { title: "Oreimo - My Sister Can't Be This Cute", img: "/img/Oreimo - My Sister Can't Be This Cute.jpeg", section: "in-lista" },
     { title: "TONIKAWA: Over The Moon For You", img: "/img/TONIKAWA Over The Moon For You.jpeg", section: "in-lista" },
     { title: "Attack on titan", img: "/img/attack on titan.jpg", section: "in-lista" },
