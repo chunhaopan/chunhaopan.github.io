@@ -88,11 +88,18 @@ const animeDatabase = [
     { title: "Girls Band Cry", img: "https://cdn.myanimelist.net/images/anime/1711/140515.jpg", section: "apr26-set26" , tier:"A"},
     { title: "Lucky☆Star", img: "https://cdn.myanimelist.net/images/anime/1561/115660.jpg", section: "apr26-set26" , tier:"A"},
     { title: "False Memory", img: "https://cdn.myanimelist.net/images/anime/1288/147047.jpg", section: "apr26-set26" , tier:"A"},
-
+    { title: "The Disastrous Life of Saiki K", img: "https://cdn.myanimelist.net/images/anime/1973/142750.jpg", section: "apr26-set26" , tier:"A"},
+    // --- OTTOBRE 2025 - MARZO 2026 ---
+    { title: "Blue Box", img: "https://cdn.myanimelist.net/images/anime/1341/145349.jpg", section: "ott26-mar27" , tier:"C"},
+    { title: "Onimai: I'm Now Your Sister!", img: "https://cdn.myanimelist.net/images/anime/1058/131632.jpg", section: "ott26-mar27" , tier:"A"},
+    { title: "There's No Freaking Way I'll be Your Lover! Unless...", img: "https://cdn.myanimelist.net/images/anime/1887/150496.jpg", section: "ott26-mar27" , tier:"B"},
+    { title: "FX Fighter Kurumi-chan", img: "https://cdn.myanimelist.net/images/anime/1928/160253.jpg", section: "ott26-mar27" , tier:"C"},
+    { title: "Even the Student Council Has Its Holes!", img: "https://cdn.myanimelist.net/images/anime/1877/160134.jpg", section: "ott26-mar27" , tier:"A"},
+    { title: "My Teen Romance Comedy: SNAFU", img: "/img/My Teen Romance Comedy SNAFU.jpeg", section: "ott26-mar27", tier:"B" },
+   
     // --- ANIME IN LISTA ---
     { title: "Made in abyss", img: "/img/made in abyss.jpg", section: "in-lista" },
     { title: "Saekano: How to Raise a Boring Girlfriend", img: "/img/Saekano How to Raise a Boring Girlfriend.jpeg", section: "in-lista" },
-    { title: "My Teen Romance Comedy: SNAFU", img: "/img/My Teen Romance Comedy SNAFU.jpeg", section: "in-lista" },
     { title: "Oreimo - My Sister Can't Be This Cute", img: "/img/Oreimo - My Sister Can't Be This Cute.jpeg", section: "in-lista" },
     { title: "TONIKAWA: Over The Moon For You", img: "/img/TONIKAWA Over The Moon For You.jpeg", section: "in-lista" },
     { title: "Attack on titan", img: "/img/attack on titan.jpg", section: "in-lista" },
